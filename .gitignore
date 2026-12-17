@@ -1,0 +1,22 @@
+# Roblox Studio & Rojo lock / build outputs
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxl
+*.rbxlx
+build/
+sourcemap.json
+
+# Package managers & tool caches
+Packages/
+DevPackages/
+.rokit/
+.pesde/
+pesde_packages/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+.vscode/
+.idea/
